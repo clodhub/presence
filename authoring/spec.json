@@ -1,6 +1,6 @@
 {
   "name": "presence",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "title": "Presence",
   "description": "Notices absent participants and pauses or carries on by rule.",
   "facilities": [
@@ -55,7 +55,7 @@
     "server"
   ],
   "tools": {
-    "node": "26.5.0"
+    "node": "26.5"
   },
   "suites": [
     {
@@ -66,7 +66,7 @@
         "tests/server.test.ts"
       ],
       "tools": {
-        "node": "26.5.0"
+        "node": "26.5"
       },
       "scope": "required-local",
       "fixtures": [
@@ -110,13 +110,13 @@
   "classes": [
     {
       "reference": {
-        "name": "ourapps-ae/presence-class",
+        "name": "clodhub/presence-class",
         "version": "1.1.0",
-        "digest": "7c80f0630ea3b103859c0a8ee4265042b9d1b24c567a09943e8218929252e541"
+        "digest": "ea265dab6216eecb7f6f4a8e4a1d8239c0c0adff85c37ffecc8cd7a335f0458a"
       },
       "descriptor": {
         "format": 2,
-        "name": "ourapps-ae/presence-class",
+        "name": "clodhub/presence-class",
         "version": "1.1.0",
         "title": "Presence",
         "summary": "Who is connected, away or back, and missed turns",
@@ -168,7 +168,7 @@
           },
           {
             "path": "classes/presence-class/presence.json",
-            "digest": "fc6b1b7d3ca315a22ab0c731882ef54446499e34753a63aef2e999f8bac42e3d"
+            "digest": "3f6e0f1c019481d5dd0924b67762a85cd0eb70b018085c73034199c5f51477f5"
           },
           {
             "path": "classes/presence-class/runtime.mjs",
@@ -204,9 +204,9 @@
   ],
   "implements": [
     {
-      "name": "ourapps-ae/presence-class",
+      "name": "clodhub/presence-class",
       "version": "1.1.0",
-      "digest": "7c80f0630ea3b103859c0a8ee4265042b9d1b24c567a09943e8218929252e541"
+      "digest": "ea265dab6216eecb7f6f4a8e4a1d8239c0c0adff85c37ffecc8cd7a335f0458a"
     }
   ],
   "upstream": [],
@@ -226,10 +226,10 @@
     "owners": [
       "Level N Ltd"
     ],
-    "contact": "https://github.com/ourapps-ae/presence/issues",
-    "repository": "https://github.com/ourapps-ae/presence",
+    "contact": "https://github.com/clodhub/presence/issues",
+    "repository": "https://github.com/clodhub/presence",
     "updates": {
-      "source": "https://github.com/ourapps-ae/presence/releases",
+      "source": "https://github.com/clodhub/presence/releases",
       "strategy": "manual"
     }
   },
