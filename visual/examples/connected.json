@@ -7,19 +7,19 @@
   "focus": "component",
   "definitions": [
     {
-      "id": "clodhub.presence",
+      "id": "com.clodhub.presence",
       "name": "Presence",
       "kind": "component",
       "status": "example",
-      "package": "clodhub/presence",
-      "version": "0.10.0",
+      "package": "pkg:clod/com.clodhub/presence",
+      "version": "0.11.0",
       "ports": [
         {
           "id": "guest-identity",
           "name": "Guest identity",
           "direction": "input",
           "kind": "interface",
-          "type": "ae/guest-identity",
+          "type": "com.clodhub/guest-identity",
           "version": "1.0.0",
           "required": true,
           "cardinality": "one"
@@ -29,7 +29,7 @@
           "name": "Presence",
           "direction": "output",
           "kind": "interface",
-          "type": "ae/presence",
+          "type": "com.clodhub/presence",
           "version": "1.0.0"
         }
       ],
@@ -72,7 +72,7 @@
           "name": "Presence",
           "direction": "input",
           "kind": "interface",
-          "type": "ae/presence",
+          "type": "com.clodhub/presence",
           "version": "1.0.0",
           "required": true,
           "cardinality": "one"
@@ -82,7 +82,7 @@
           "name": "Guest identity",
           "direction": "output",
           "kind": "interface",
-          "type": "ae/guest-identity",
+          "type": "com.clodhub/guest-identity",
           "version": "1.0.0"
         }
       ],
@@ -93,7 +93,7 @@
     {
       "id": "component",
       "name": "Presence",
-      "definition": "clodhub.presence",
+      "definition": "com.clodhub.presence",
       "configuration": {}
     },
     {

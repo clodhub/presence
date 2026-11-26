@@ -292,7 +292,7 @@ export type PresenceApi = {
   nextWake(state: PresenceState): number | null;
 };
 
-// What `ae/presence` consumers such as the turn engine call. State is the PresenceState above.
+// What `com.clodhub/presence` consumers such as the turn engine call. State is the PresenceState above.
 export function createPresenceApi(settings: Partial<PresenceSettings> = {}): PresenceApi {
   const bound = validateSettings(settings);
   return {
